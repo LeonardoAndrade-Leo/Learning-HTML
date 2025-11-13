@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexible box</title>
+    <STYLE>
+        div.container{
+            display: flex; /*container is a kind of space where you can put some items, and here we created a space that is flexible with the items*/
+
+            /* flex-direction: row; This is the standard, if you don't right this tag automatically will have this direction*/
+
+            /*We have another directions too, for exemple flex-direction: row-reverse, flex-direction: column, flex-direction: column-reverse */
+
+            /*flex-wrap: wrap; It breaks the items to the another row when there is not space //// */  
+
+            flex-flow: row wrap; /*This is a short-hand of flex-direction AND flex-wrap */
+            background-color: orange;
+
+            
+    
+        }
+        div.item{
+            background-color: rgb(255, 255, 131);
+            border: 1px solid black;
+            text-align: center;
+            
+
+        }
+    </STYLE>
+</head>
+<body>
+    <div class="container">
+        <div class="item">Exemplo de bloco A</div>
+        <div class="item">Exemplo de bloco B</div>
+        <div class="item">Exemplo de bloco C</div>
+        <div class="item">Exemplo de bloco D</div>
+        <div class="item">Exemplo de bloco E</div>
+        <div class="item">Exemplo de bloco F</div>
+        <div class="item">Exemplo de bloco G</div>
+        
+
+    </div>
+</body>
+</html>
