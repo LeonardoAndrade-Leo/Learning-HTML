@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        div.container {
+            display: flex;
+            flex-wrap: wrap;
+            background-color: rgb(103, 119, 224);
+            height: 70px;
+            /*it is here just to test the align-items*/
+            justify-content: flex-start;
+            /*This makes the items be in the beggining of the main-axis*/
+            margin-bottom: 20px;
+            /*Just a little space between the containers*/
+            align-items: flex-start;
+            /*This makes the items be in the beggining of the cross-axis*/
+        }
+
+        div.container1 {
+            display: flex;
+            flex-wrap: wrap;
+            height: 100px;
+            background-color: rgb(163, 104, 219);
+            justify-content: flex-end;
+            /*This makes the items be in the end of the main-axis*/
+            margin-bottom: 20px;
+            align-items: flex-end;
+            /*This makes the items be in the end of the cross-axis*/
+
+        }
+
+        div.container2 {
+            display: flex;
+            flex-wrap: wrap;
+            height: 100px;
+            background-color: rgb(104, 211, 114);
+            justify-content: center;
+            /*This makes the items be in the center of the main-axis*/
+            margin-bottom: 20px;
+            align-items: center;
+            /*This makes the items be in the center of the cross-axis*/
+
+
+        }
+
+        div.container3 {
+            display: flex;
+            flex-wrap: wrap;
+            height: 100px;
+            background-color: rgb(224, 151, 112);
+            justify-content: space-between;
+            /*This makes the first and last items be in the beggininng and the end of the main-axis, and all the items have the same space between them*/
+            margin-bottom: 20px;
+            align-items: center;
+
+
+
+        }
+
+        div.container4 {
+            display: flex;
+            flex-wrap: wrap;
+            height: 100px;
+            background-color: rgb(215, 103, 189);
+            justify-content: space-evenly;
+            /*This places the items in a way that each have the same space, even in the beggining and the end of the main-axis */
+            margin-bottom: 20px;
+            align-items: center;
+
+
+        }
+
+        div.container5 {
+            display: flex;
+            flex-wrap: wrap;
+            height: 100px;
+            background-color: rgb(197, 211, 116);
+            justify-content: space-around;
+            /* This divides the conatainer with equal spaces*/
+            margin-bottom: 20px;
+            align-items: center;
+
+
+        }
+
+        div.item {
+
+            background-color: rgb(255, 255, 255);
+            text-align: center;
+            border: 1px solid black;
+
+
+
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+
+        <div class="item">1</div>
+        <div class="item">2</div>
+        <div class="item">3</div>
+        <div class="item">4</div>
+        <div class="item">5</div>
+        <div class="item">6</div>
+
+    </div>
+
+    <div class="container1">
+        <div class="item">1</div>
+        <div class="item">2</div>
+        <div class="item">3</div>
+        <div class="item">4</div>
+        <div class="item">5</div>
+        <div class="item">6</div>
+
+    </div>
+
+    <div class="container2">
+        <div class="item">1</div>
+        <div class="item">2</div>
+        <div class="item">3</div>
+        <div class="item">4</div>
+        <div class="item">5</div>
+        <div class="item">6</div>
+
+    </div>
+    <div class="container3">
+        <div class="item">1</div>
+        <div class="item">2</div>
+        <div class="item">3</div>
+        <div class="item">4</div>
+        <div class="item">5</div>
+        <div class="item">6</div>
+
+    </div>
+    <div class="container4">
+        <div class="item">1</div>
+        <div class="item">2</div>
+        <div class="item">3</div>
+        <div class="item">4</div>
+        <div class="item">5</div>
+        <div class="item">6</div>
+
+    </div>
+    <div class="container5">
+        <div class="item">1</div>
+        <div class="item">2</div>
+        <div class="item">3</div>
+        <div class="item">4</div>
+        <div class="item">5</div>
+        <div class="item">6</div>
+
+    </div>
+</body>
+
+</html>

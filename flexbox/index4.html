@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div.container{
+            background-color: yellow;
+            display: flex;
+            flex-flow: row wrap;
+            border: 1px solid black;
+            height: 300px;
+            align-content:flex-end; /*This makes the lines be in the end of the cross-axis.*/
+            margin-bottom: 100px;
+            
+
+        }
+        div.container2{
+            background-color: red;
+            display: flex;
+            height: 300px;
+            align-content: flex-start; /*This makes the lines be in the beggining of the cross-axis. If we don't specify what type it is, it would be "stretch' automatically*/
+            flex-flow: row wrap; /*The align-content needs the wrap to work, because it has to break to the another line!!!!*/
+            margin-bottom: 100px;
+        }
+        div.container3{
+            display: flex;
+            height: 300px;
+            margin-bottom: 100px;
+            align-content: center;
+            background-color: rgb(124, 162, 62);
+            flex-flow: row wrap;
+
+        }
+        div.container4{
+            display: flex;
+            height: 300px;
+            flex-flow: row wrap;
+            background-color: rgb(255, 72, 0);
+            align-content: space-between; /*This makes the first and last line be on de cornor od the cross-axis, dividing them with equal spaces between them*/
+            margin-bottom: 100px;
+
+        }
+
+        div.container5{
+            background-color: blueviolet;
+            display: flex;
+            height: 300px;
+            flex-flow: row wrap;
+            align-content: space-evenly; /*The only difference between the space-between and space-evenly is that space-evenly doesn't make the first line be in the beggining of the cross-axis and the the last one be in the end*/
+            margin-bottom: 100px;
+
+        }
+
+        div.container6{
+            background-color: brown;
+            display: flex;
+            height: 300px;
+            flex-flow: row wrap;
+            align-content: space-around;/*This divides the container in paers and make the lines be in the center od each division*/
+
+
+        }
+        div.item{
+            background-color: orange;
+            border: 1px solid black;
+            text-align: center;
+            padding: 40px;
+            
+
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="item">a</div>
+        <div class="item">b</div>
+        <div class="item">c</div>
+        <div class="item">d</div>
+        <div class="item">e</div>
+        <div class="item">f</div>
+        <div class="item">g</div>
+        <div class="item">h</div>
+        <div class="item">i</div>
+        <div class="item">j</div>
+        <div class="item">k</div>
+    </div>
+
+        <div class="container2">
+        <div class="item">a</div>
+        <div class="item">b</div>
+        <div class="item">c</div>
+        <div class="item">d</div>
+        <div class="item">e</div>
+        <div class="item">f</div>
+        <div class="item">g</div>
+        <div class="item">h</div>
+        <div class="item">i</div>
+        <div class="item">j</div>
+        <div class="item">k</div>
+    </div>
+
+            <div class="container3">
+        <div class="item">a</div>
+        <div class="item">b</div>
+        <div class="item">c</div>
+        <div class="item">d</div>
+        <div class="item">e</div>
+        <div class="item">f</div>
+        <div class="item">g</div>
+        <div class="item">h</div>
+        <div class="item">i</div>
+        <div class="item">j</div>
+        <div class="item">k</div>
+    </div>
+
+        <div class="container4">
+        <div class="item">a</div>
+        <div class="item">b</div>
+        <div class="item">c</div>
+        <div class="item">d</div>
+        <div class="item">e</div>
+        <div class="item">f</div>
+        <div class="item">g</div>
+        <div class="item">h</div>
+        <div class="item">i</div>
+        <div class="item">j</div>
+        <div class="item">k</div>
+    </div>
+
+        <div class="container5">
+        <div class="item">a</div>
+        <div class="item">b</div>
+        <div class="item">c</div>
+        <div class="item">d</div>
+        <div class="item">e</div>
+        <div class="item">f</div>
+        <div class="item">g</div>
+        <div class="item">h</div>
+        <div class="item">i</div>
+        <div class="item">j</div>
+        <div class="item">k</div>
+    </div>
+
+        <div class="container6">
+        <div class="item">a</div>
+        <div class="item">b</div>
+        <div class="item">c</div>
+        <div class="item">d</div>
+        <div class="item">e</div>
+        <div class="item">f</div>
+        <div class="item">g</div>
+        <div class="item">h</div>
+        <div class="item">i</div>
+        <div class="item">j</div>
+        <div class="item">k</div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div.container{
+            display: flex;
+            background-color:orange ;
+            height: 400px;
+            flex-flow: row wrap;
+            justify-content: space-between;
+            align-items: center;
+            border: solid black 1px;
+        }
+        div.item{
+            background-color: yellow;
+            border: solid black 1px;
+            padding: 20px;
+        }
+        /* Below we have some ids that i created to each item have a specific align-self*/
+        div#start{ 
+            align-self: flex-start; /*Makes the item be in the beggining of the cross-axis*/
+        }
+        div#end{
+            align-self: flex-end; /*Makes the item be in the end of the cross-axis*/
+        }
+        div#center{
+            align-self: center; /*Makes the item be in the center of the cross-axis*/
+        }
+        div#stretch{
+            align-self: stretch; /*Makes the item stretch from the beggining of the cross axis until the end of it. It is automatically placed if not specified*/
+        }
+        div#auto{
+            align-self: auto; /*Makes the item receive the same characteristic of align-items from the main container*/
+        }
+            
+    
+        
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="item" id="start">a</div>
+        <div class="item" id="end">b</div>
+        <div class="item" id="center">c</div>
+        <div class="item" id="stretch">d</div>
+        <div class="item" id="auto">e</div>
+        
+    </div>
+</body>
+</html>
